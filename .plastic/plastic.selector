@@ -1,0 +1,4 @@
+repository "Wild-Survival 2025-07-31_22-55-39/Wild-Survival@18968280592782@cloud"
+  path "/"
+    br "/main"
+    co "/main"
